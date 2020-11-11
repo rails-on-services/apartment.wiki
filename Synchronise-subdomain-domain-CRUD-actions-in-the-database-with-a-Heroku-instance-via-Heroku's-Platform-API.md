@@ -1,4 +1,4 @@
-Taken from @ben-gy [ticket](https://github.com/rails-on-services/apartment/issues/107)
+Taken from [@ben-gy](https://github.com/ben-gy) [ticket](https://github.com/rails-on-services/apartment/issues/107)
 
 > I've spent a lot of time consolidating information creating a pattern that uses a series of callbacks on a Tenant model that synchronises subdomain/domain CRUD actions in the database with a Heroku instance via Heroku's Platform API.
 I think this could be useful for a lot of people using this gem. For now, here's a snapshot of what I've done...
