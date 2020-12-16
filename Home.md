@@ -1,6 +1,7 @@
 Welcome to the apartment wiki!
 
-- [[Tenant Creation]]
-- [[Tenant Switching]]
-- [[Tenant Deletion]]
-- [[Custom prompt]]
+1. Tenant management
+    1. [[Tenant Creation]]
+    1. [[Tenant Switching]]
+    1. [[Tenant Deletion]]
+1. [[Custom prompt]]
